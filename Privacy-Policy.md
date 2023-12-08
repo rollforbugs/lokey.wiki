@@ -1,0 +1,1 @@
+LoKey doesn't collect any data. I'm way too lazy to set up any kind of server to gather that data.
